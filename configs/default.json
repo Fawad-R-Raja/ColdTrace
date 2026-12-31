@@ -1,0 +1,26 @@
+{
+  "_comment": "Illustrative baseline, used by the regression tests. Times are hours of the day; values above 24 are the next day (26 = 02:00). Parameters are illustrative, not fitted to a real appliance.",
+  "plant": {
+    "T_room": 22.0, "UA": 1.8, "C_air": 10000.0, "h_af": 5.0, "C_food": 20930.0,
+    "Q_comp": 80.0, "Q_heat": 60.0, "Q_door": 200.0, "T_init_air": 3.0, "T_init_food": 3.0
+  },
+  "controller": {
+    "setpoint": 3.0, "hysteresis": 1.0,
+    "defrost_windows": [[26.0, 26.333333333333332]],
+    "door_openings": [18.5, 19.5, 31.5], "door_duration_min": 2.0
+  },
+  "sim": {"start_h": 18.0, "duration_h": 24.0, "dt_s": 10.0, "food_limit_C": 4.44, "check_time_h": 32.0},
+  "attacks": [
+    {"name": "A1 forced defrost", "start_h": 22.0, "end_h": 30.0, "compressor_off": true, "heater_on": true},
+    {"name": "A2 high setpoint", "start_h": 22.0, "end_h": 30.0, "setpoint": 12.0},
+    {"name": "A3 compressor off", "start_h": 22.0, "end_h": 30.0, "compressor_off": true},
+    {"name": "A4 low and slow", "start_h": 22.0, "end_h": 30.0, "setpoint": 8.0}
+  ],
+  "defences": [
+    {"name": "No defence", "kind": "none"},
+    {"name": "B1 excursion timer", "kind": "B1", "trigger_C": 8.0, "hold_min": 45.0, "release_C": 5.0},
+    {"name": "B2 invariants", "kind": "B2", "sp_min": 1.0, "sp_max": 8.0, "comp_off_margin_C": 2.0,
+     "defrost_min_gap_h": 6.0, "defrost_max_min": 30.0},
+    {"name": "B3 envelope", "kind": "B3", "envelope_C": 10.0, "release_C": 5.0}
+  ]
+}

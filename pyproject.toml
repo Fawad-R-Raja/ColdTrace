@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "coldtrace"
+version = "0.1.0"
+description = "ColdTrace: simulator of cyber-attacks and defences on a connected refrigerator, scored on food-safety exposure"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = ["numpy"]
+authors = [{name = "Fawad Riasat Raja", email = "fawad.raja@vu.edu.au"}]
+
+[project.optional-dependencies]
+test = ["pytest"]
+plot = ["matplotlib"]
+
+[project.scripts]
+coldtrace = "coldtrace.cli:main"
+
+[tool.setuptools]
+packages = ["coldtrace"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

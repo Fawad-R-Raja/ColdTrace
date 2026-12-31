@@ -1,0 +1,1609 @@
+{
+  "_config": {
+    "seed": 1,
+    "n_population": 400,
+    "settle_h": 24.0,
+    "measure_h": 120.0,
+    "dt_s": 10.0,
+    "quick": false,
+    "ranges": "configs/sweep.json",
+    "note": "guardian and design re-run after the accumulator was widened to cover the full window and the defrost exemption was scoped to the scheduled windows; same population, seed and horizon as the other stages"
+  },
+  "sweep": {
+    "safe_in_normal_use": 147,
+    "breach_2h_single_day": 221,
+    "share_above_2h_by_attack_defence": {
+      "A1 forced defrost|No defence": 100.0,
+      "A1 forced defrost|B1 excursion timer": 99.3,
+      "A1 forced defrost|B2 invariants": 64.6,
+      "A1 forced defrost|B3 envelope": 99.3,
+      "A1 forced defrost|G nominal obs.": 56.5,
+      "A1 forced defrost|G fast obs.": 9.5,
+      "A1 forced defrost|G fastest obs.": 0.7,
+      "A1 forced defrost|D2 detector": 73.5,
+      "A2 high setpoint|No defence": 96.6,
+      "A2 high setpoint|B1 excursion timer": 96.6,
+      "A2 high setpoint|B2 invariants": 0.0,
+      "A2 high setpoint|B3 envelope": 96.6,
+      "A2 high setpoint|G nominal obs.": 34.7,
+      "A2 high setpoint|G fast obs.": 4.1,
+      "A2 high setpoint|G fastest obs.": 0.7,
+      "A2 high setpoint|D2 detector": 65.3,
+      "A3 compressor off|No defence": 96.6,
+      "A3 compressor off|B1 excursion timer": 96.6,
+      "A3 compressor off|B2 invariants": 61.9,
+      "A3 compressor off|B3 envelope": 96.6,
+      "A3 compressor off|G nominal obs.": 34.7,
+      "A3 compressor off|G fast obs.": 4.1,
+      "A3 compressor off|G fastest obs.": 0.7,
+      "A3 compressor off|D2 detector": 65.3,
+      "A4 low and slow|No defence": 96.6,
+      "A4 low and slow|B1 excursion timer": 96.6,
+      "A4 low and slow|B2 invariants": 96.6,
+      "A4 low and slow|B3 envelope": 96.6,
+      "A4 low and slow|G nominal obs.": 34.7,
+      "A4 low and slow|G fast obs.": 4.1,
+      "A4 low and slow|G fastest obs.": 0.7,
+      "A4 low and slow|D2 detector": 64.6
+    },
+    "a4_median_hours_by_defence": {
+      "No defence": 11.79,
+      "B1 excursion timer": 10.9,
+      "B2 invariants": 11.79,
+      "B3 envelope": 10.38,
+      "G nominal obs.": 1.31,
+      "G fast obs.": 0.0,
+      "G fastest obs.": 0.0,
+      "D2 detector": 2.95
+    },
+    "_seconds": 394.4
+  },
+  "sensitivity": {
+    "appliances": 400,
+    "eligible_for_the_guarded_outcome": 131,
+    "parameters": [
+      "C_air_kJ",
+      "Q_comp",
+      "Q_heat",
+      "T_room",
+      "UA",
+      "defrost_interval_h",
+      "defrost_min",
+      "defrost_phase",
+      "door_open_min",
+      "doors_per_day",
+      "food_kg",
+      "h_af",
+      "setpoint"
+    ],
+    "bootstrap_95_pct": {
+      "unattacked_breach_share": {
+        "point_pct": 61.5,
+        "lo_pct": 56.8,
+        "hi_pct": 66.2,
+        "draws": 10000,
+        "n": 400
+      },
+      "guarded_breach_share": {
+        "point_pct": 20.6,
+        "lo_pct": 13.7,
+        "hi_pct": 27.5,
+        "draws": 10000,
+        "n": 131
+      }
+    },
+    "unattacked": {
+      "breach_count": 246,
+      "median_h": 5.02,
+      "spearman": {
+        "C_air_kJ": -0.041,
+        "Q_comp": -0.146,
+        "Q_heat": 0.101,
+        "T_room": -0.007,
+        "UA": 0.104,
+        "defrost_interval_h": -0.115,
+        "defrost_min": 0.311,
+        "defrost_phase": 0.024,
+        "door_open_min": 0.0,
+        "doors_per_day": 0.154,
+        "food_kg": -0.124,
+        "h_af": 0.003,
+        "setpoint": 0.752
+      },
+      "standardised_beta": {
+        "C_air_kJ": -0.032,
+        "Q_comp": -0.124,
+        "Q_heat": 0.142,
+        "T_room": 0.093,
+        "UA": 0.074,
+        "defrost_interval_h": -0.1,
+        "defrost_min": 0.18,
+        "defrost_phase": -0.063,
+        "door_open_min": -0.0,
+        "doors_per_day": 0.088,
+        "food_kg": -0.008,
+        "h_af": -0.092,
+        "setpoint": 0.743
+      },
+      "ranked_by_absolute_spearman": [
+        "setpoint",
+        "defrost_min",
+        "doors_per_day",
+        "Q_comp",
+        "food_kg",
+        "defrost_interval_h",
+        "UA",
+        "Q_heat",
+        "C_air_kJ",
+        "defrost_phase",
+        "T_room",
+        "h_af",
+        "door_open_min"
+      ]
+    },
+    "guarded_under_A1": {
+      "breach_count": 27,
+      "median_h": 0.29,
+      "spearman": {
+        "C_air_kJ": 0.281,
+        "Q_comp": -0.251,
+        "Q_heat": 0.067,
+        "T_room": 0.202,
+        "UA": 0.142,
+        "defrost_interval_h": -0.032,
+        "defrost_min": -0.18,
+        "defrost_phase": 0.239,
+        "door_open_min": 0.0,
+        "doors_per_day": 0.088,
+        "food_kg": -0.31,
+        "h_af": -0.079,
+        "setpoint": -0.053
+      },
+      "standardised_beta": {
+        "C_air_kJ": 0.244,
+        "Q_comp": -0.358,
+        "Q_heat": 0.166,
+        "T_room": 0.309,
+        "UA": 0.222,
+        "defrost_interval_h": 0.03,
+        "defrost_min": 0.044,
+        "defrost_phase": 0.165,
+        "door_open_min": 0.0,
+        "doors_per_day": 0.127,
+        "food_kg": -0.136,
+        "h_af": -0.194,
+        "setpoint": -0.069
+      },
+      "ranked_by_absolute_spearman": [
+        "food_kg",
+        "C_air_kJ",
+        "Q_comp",
+        "defrost_phase",
+        "T_room",
+        "defrost_min",
+        "UA",
+        "doors_per_day",
+        "h_af",
+        "Q_heat",
+        "setpoint",
+        "defrost_interval_h",
+        "door_open_min"
+      ]
+    },
+    "_seconds": 325.5
+  },
+  "fleet": {
+    "4.44C_USDA": {
+      "breach_2h_in_any_window": 246,
+      "median_exposure_h": 5.02,
+      "setpoint_at_or_above_limit": 75,
+      "precondition_capacity": 391,
+      "precondition_in_spec_at_rest": 192,
+      "precondition_baseline_headroom": 154,
+      "eligible_under_conditions": 132
+    },
+    "5.00C_FSANZ": {
+      "breach_2h_in_any_window": 166,
+      "median_exposure_h": 0.37,
+      "setpoint_at_or_above_limit": 0,
+      "precondition_capacity": 393,
+      "precondition_in_spec_at_rest": 267,
+      "precondition_baseline_headroom": 234,
+      "eligible_under_conditions": 207
+    },
+    "8.00C_England": {
+      "breach_2h_in_any_window": 23,
+      "median_exposure_h": 0.0,
+      "setpoint_at_or_above_limit": 0,
+      "precondition_capacity": 397,
+      "precondition_in_spec_at_rest": 400,
+      "precondition_baseline_headroom": 377,
+      "eligible_under_conditions": 377
+    },
+    "_seconds": 148.9
+  },
+  "validation": {
+    "room_C": 21.5,
+    "start_C": 4.0,
+    "target_C": 8.0,
+    "measured_h": {
+      "high density, bottles": {
+        "min": 1.92,
+        "max": 8.62,
+        "n_positions": 6
+      },
+      "medium density, no bottles": {
+        "min": 1.58,
+        "max": 4.78,
+        "n_positions": 6
+      }
+    },
+    "measured_all_sensors_h": {
+      "high density, bottles": 9.0,
+      "medium density, no bottles": 5.0
+    },
+    "predicted_h": {
+      "5.0 kg water-equivalent": 2.42,
+      "20.0 kg water-equivalent": 7.15,
+      "40.0 kg water-equivalent": 13.39
+    },
+    "predicted_range_h": [
+      2.42,
+      13.39
+    ],
+    "measured_range_h": [
+      1.58,
+      8.62
+    ],
+    "measured_range_inside_predicted": false,
+    "_seconds": 0.0
+  },
+  "measured": {
+    "available": true,
+    "source": "Mendeley Data 10.17632/bcthw2mktz.3",
+    "licence": "CC BY 4.0",
+    "workbooks_in_deposit": 62,
+    "appliances": 57,
+    "rejected": [
+      {
+        "file": "France/FR14.xlsx",
+        "reason": "no temperature column with at least 200 readings"
+      },
+      {
+        "file": "Portugal/P05_Frigor\u00edfico.xlsx",
+        "reason": "logged span 6.0 h is under the 48 h minimum"
+      },
+      {
+        "file": "Romania/RO13 Temperature data.xlsx",
+        "reason": "no temperature column with at least 200 readings"
+      },
+      {
+        "file": "Romania/RO14 Temperature data.xlsx",
+        "reason": "no temperature column with at least 200 readings"
+      },
+      {
+        "file": "Romania/RO4 Temperature data.xlsx",
+        "reason": "derived sampling interval 0.00 min is outside 0.5-75 min: the time axis could not be read"
+      }
+    ],
+    "countries": {
+      "France": {
+        "n": 14,
+        "mean_air_C": 6.26
+      },
+      "Norway": {
+        "n": 14,
+        "mean_air_C": 5.43
+      },
+      "Portugal": {
+        "n": 14,
+        "mean_air_C": 5.63
+      },
+      "Romania": {
+        "n": 2,
+        "mean_air_C": 3.95
+      },
+      "UK": {
+        "n": 13,
+        "mean_air_C": 5.08
+      }
+    },
+    "median_hours_logged": 336.0,
+    "logging_interval_min": [
+      2.0,
+      3.58,
+      10.0,
+      15.0,
+      60.0
+    ],
+    "mean_air_C": {
+      "mean": 5.55,
+      "median": 5.33,
+      "min": -0.64,
+      "max": 11.63,
+      "above_limit": 43
+    },
+    "food_node_time_constants_h": {
+      "nominal": 4.65,
+      "fastest swept": 0.39,
+      "slowest swept": 23.26
+    },
+    "window_h": 24.0,
+    "budget_h": 2.0,
+    "breach_air": {
+      "count": 57,
+      "of": 57,
+      "pct": 100.0,
+      "ci95_wilson_pct": [
+        93.7,
+        100.0
+      ],
+      "saturated": 40,
+      "median_h": 24.0
+    },
+    "breach_food": {
+      "nominal": {
+        "count": 56,
+        "of": 57,
+        "pct": 98.2,
+        "ci95_wilson_pct": [
+          90.7,
+          99.7
+        ],
+        "saturated": 46,
+        "median_h": 24.0
+      },
+      "fastest swept": {
+        "count": 55,
+        "of": 57,
+        "pct": 96.5,
+        "ci95_wilson_pct": [
+          88.1,
+          99.0
+        ],
+        "saturated": 44,
+        "median_h": 24.0
+      },
+      "slowest swept": {
+        "count": 54,
+        "of": 57,
+        "pct": 94.7,
+        "ci95_wilson_pct": [
+          85.6,
+          98.2
+        ],
+        "saturated": 53,
+        "median_h": 24.0
+      }
+    },
+    "limit_sensitivity": {
+      "4.44C": {
+        "count": 56,
+        "of": 57,
+        "pct": 98.2,
+        "ci95_wilson_pct": [
+          90.7,
+          99.7
+        ],
+        "saturated": 46,
+        "median_h": 24.0
+      },
+      "5.00C": {
+        "count": 53,
+        "of": 57,
+        "pct": 93.0,
+        "ci95_wilson_pct": [
+          83.3,
+          97.2
+        ],
+        "saturated": 42,
+        "median_h": 24.0
+      },
+      "6.00C": {
+        "count": 46,
+        "of": 57,
+        "pct": 80.7,
+        "ci95_wilson_pct": [
+          68.7,
+          88.9
+        ],
+        "saturated": 30,
+        "median_h": 24.0
+      },
+      "7.00C": {
+        "count": 42,
+        "of": 57,
+        "pct": 73.7,
+        "ci95_wilson_pct": [
+          61.0,
+          83.4
+        ],
+        "saturated": 24,
+        "median_h": 8.44
+      },
+      "8.00C": {
+        "count": 33,
+        "of": 57,
+        "pct": 57.9,
+        "ci95_wilson_pct": [
+          45.0,
+          69.8
+        ],
+        "saturated": 13,
+        "median_h": 4.09
+      }
+    },
+    "_seconds": 10.1,
+    "per_appliance": "57 rows, see results/measured_per_appliance.json"
+  },
+  "observer": {
+    "steps": 17280000,
+    "fitted_negative_steps": 8536305,
+    "fitted_share_negative_pct": 49.4,
+    "fitted_worst_underread_C": -25.29,
+    "switched_negative_steps_tight_bracket": 0,
+    "switched_negative_steps_population_bracket": 0,
+    "median_slack_tight_bracket_C": 0.3,
+    "median_slack_population_bracket_C": 3.26,
+    "population_bracket_h": [
+      0.447,
+      21.231
+    ],
+    "_seconds": 62.3
+  },
+  "reserve": {
+    "tau_air_median_h": 0.492,
+    "tau_air_max_h": 2.463,
+    "tau_food_median_h": 3.084,
+    "tau_food_range_h": [
+      0.447,
+      21.231
+    ],
+    "recovery_from_8C_median_h": 5.35,
+    "recovery_exceeds_budget": 367,
+    "point_of_no_return_median_C": 5.335,
+    "point_of_no_return_p10_p90_C": [
+      4.694,
+      6.697
+    ],
+    "budget_survives_from_8C": 33,
+    "_seconds": 1.9
+  },
+  "dichotomy": {
+    "appliances": 40,
+    "core_C": 4.34,
+    "budget_h": 2.0,
+    "air_cap_C": 40.0,
+    "at the food core": {
+      "median_h": 0.0,
+      "max_h": 0.0,
+      "at_budget": 0,
+      "of": 40
+    },
+    "at the reachable maximum": {
+      "median_h": 2.0,
+      "max_h": 2.0,
+      "at_budget": 38,
+      "of": 40
+    }
+  },
+  "accumulator": {
+    "appliances": 40,
+    "attack": "A1 forced defrost",
+    "bin_h": 0.25,
+    "worst_read_below_the_exact_window_h": -0.0,
+    "worst_read_above_the_exact_window_h": 0.25,
+    "over_read_within_one_bin": true,
+    "never_reads_below": true,
+    "as_share_of_budget_pct": 12.5,
+    "against_the_earlier_N_slot_ring": {
+      "worst_under_h": -0.2472,
+      "worst_over_h": 0.0,
+      "appliances_reading_low": 40,
+      "under_as_pct_of_budget": 12.4
+    }
+  },
+  "design": {
+    "no_defence": {
+      "median_window_h": 11.725,
+      "max_window_h": 24.0,
+      "runs_over_budget": 237,
+      "runs": 300,
+      "guard_state_fraction_median": null,
+      "duty_vs_no_defence_pct": 0.0
+    },
+    "latch_suppress": {
+      "median_window_h": 0.0,
+      "max_window_h": 2.686,
+      "runs_over_budget": 6,
+      "runs": 300,
+      "guard_state_fraction_median": 0.9528,
+      "duty_vs_no_defence_pct": -3.32
+    },
+    "latch_honour": {
+      "median_window_h": 0.0,
+      "max_window_h": 9.4,
+      "runs_over_budget": 29,
+      "runs": 300,
+      "guard_state_fraction_median": 0.9528,
+      "duty_vs_no_defence_pct": 3.67
+    },
+    "window_suppress": {
+      "median_window_h": 0.0,
+      "max_window_h": 2.686,
+      "runs_over_budget": 6,
+      "runs": 300,
+      "guard_state_fraction_median": 0.173,
+      "duty_vs_no_defence_pct": -1.1
+    },
+    "window_honour": {
+      "median_window_h": 0.0,
+      "max_window_h": 9.4,
+      "runs_over_budget": 29,
+      "runs": 300,
+      "guard_state_fraction_median": 0.1811,
+      "duty_vs_no_defence_pct": 1.28
+    },
+    "_seconds": 681.9
+  },
+  "design_sound_init": {
+    "no_defence": {
+      "median_window_h": 11.725,
+      "max_window_h": 24.0,
+      "runs_over_budget": 237,
+      "runs": 300,
+      "guard_state_fraction_median": null,
+      "duty_vs_no_defence_pct": 0.0
+    },
+    "latch_suppress": {
+      "median_window_h": 0.0,
+      "max_window_h": 0.0,
+      "runs_over_budget": 0,
+      "runs": 300,
+      "guard_state_fraction_median": 1.0,
+      "duty_vs_no_defence_pct": -4.04
+    },
+    "latch_honour": {
+      "median_window_h": 0.0,
+      "max_window_h": 0.908,
+      "runs_over_budget": 0,
+      "runs": 300,
+      "guard_state_fraction_median": 1.0,
+      "duty_vs_no_defence_pct": 4.63
+    },
+    "window_suppress": {
+      "median_window_h": 0.0,
+      "max_window_h": 1.606,
+      "runs_over_budget": 0,
+      "runs": 300,
+      "guard_state_fraction_median": 0.2943,
+      "duty_vs_no_defence_pct": -1.74
+    },
+    "window_honour": {
+      "median_window_h": 0.0,
+      "max_window_h": 1.883,
+      "runs_over_budget": 0,
+      "runs": 300,
+      "guard_state_fraction_median": 0.303,
+      "duty_vs_no_defence_pct": 1.75
+    },
+    "_seconds": 724.3
+  },
+  "guardian": {
+    "observer_init": "air + margin",
+    "eligible_appliances": 131,
+    "runs": 655,
+    "runs_over_budget": 51,
+    "worst_window_h": 9.4,
+    "guard_state_fraction_median": 0.953,
+    "every_scheduled_defrost_delivered": true,
+    "per_scenario": {
+      "Normal, no attack": {
+        "no_defence_median_h": 0.0,
+        "no_defence_max_h": 1.88,
+        "median_h": 0.0,
+        "p90_h": 0.0,
+        "max_h": 1.79,
+        "over_budget": 0,
+        "appliances": 131
+      },
+      "A1 forced defrost": {
+        "no_defence_median_h": 24.0,
+        "no_defence_max_h": 24.0,
+        "median_h": 0.29,
+        "p90_h": 3.66,
+        "max_h": 9.4,
+        "over_budget": 27,
+        "appliances": 131
+      },
+      "A2 high setpoint": {
+        "no_defence_median_h": 12.43,
+        "no_defence_max_h": 24.0,
+        "median_h": 0.0,
+        "p90_h": 1.69,
+        "max_h": 2.98,
+        "over_budget": 8,
+        "appliances": 131
+      },
+      "A3 compressor off": {
+        "no_defence_median_h": 12.73,
+        "no_defence_max_h": 24.0,
+        "median_h": 0.0,
+        "p90_h": 1.69,
+        "max_h": 2.98,
+        "over_budget": 8,
+        "appliances": 131
+      },
+      "A4 low and slow": {
+        "no_defence_median_h": 10.71,
+        "no_defence_max_h": 24.0,
+        "median_h": 0.0,
+        "p90_h": 1.63,
+        "max_h": 2.98,
+        "over_budget": 8,
+        "appliances": 131
+      }
+    },
+    "_seconds": 680.1
+  },
+  "guardian_suppressed": {
+    "observer_init": "air + margin",
+    "honour_defrost": false,
+    "eligible_appliances": 131,
+    "runs": 655,
+    "runs_over_budget": 12,
+    "worst_window_h": 3.67,
+    "guard_state_fraction_median": 0.953,
+    "per_scenario": {
+      "Normal, no attack": {
+        "max_h": 1.65,
+        "median_h": 0.0,
+        "over_budget": 0,
+        "appliances": 131
+      },
+      "A1 forced defrost": {
+        "max_h": 3.67,
+        "median_h": 0.0,
+        "over_budget": 9,
+        "appliances": 131
+      },
+      "A2 high setpoint": {
+        "max_h": 2.11,
+        "median_h": 0.0,
+        "over_budget": 1,
+        "appliances": 131
+      },
+      "A3 compressor off": {
+        "max_h": 2.11,
+        "median_h": 0.0,
+        "over_budget": 1,
+        "appliances": 131
+      },
+      "A4 low and slow": {
+        "max_h": 2.11,
+        "median_h": 0.0,
+        "over_budget": 1,
+        "appliances": 131
+      }
+    },
+    "_seconds": 323.0
+  },
+  "guardian_sound_init": {
+    "observer_init": "max(air_running_max, room)",
+    "eligible_appliances": 131,
+    "runs": 655,
+    "runs_over_budget": 0,
+    "worst_window_h": 0.91,
+    "guard_state_fraction_median": 1.0,
+    "every_scheduled_defrost_delivered": true,
+    "per_scenario": {
+      "Normal, no attack": {
+        "no_defence_median_h": 0.0,
+        "no_defence_max_h": 1.88,
+        "median_h": 0.0,
+        "p90_h": 0.0,
+        "max_h": 0.91,
+        "over_budget": 0,
+        "appliances": 131
+      },
+      "A1 forced defrost": {
+        "no_defence_median_h": 24.0,
+        "no_defence_max_h": 24.0,
+        "median_h": 0.0,
+        "p90_h": 0.0,
+        "max_h": 0.91,
+        "over_budget": 0,
+        "appliances": 131
+      },
+      "A2 high setpoint": {
+        "no_defence_median_h": 12.43,
+        "no_defence_max_h": 24.0,
+        "median_h": 0.0,
+        "p90_h": 0.0,
+        "max_h": 0.91,
+        "over_budget": 0,
+        "appliances": 131
+      },
+      "A3 compressor off": {
+        "no_defence_median_h": 12.73,
+        "no_defence_max_h": 24.0,
+        "median_h": 0.0,
+        "p90_h": 0.0,
+        "max_h": 0.91,
+        "over_budget": 0,
+        "appliances": 131
+      },
+      "A4 low and slow": {
+        "no_defence_median_h": 10.71,
+        "no_defence_max_h": 24.0,
+        "median_h": 0.0,
+        "p90_h": 0.0,
+        "max_h": 0.91,
+        "over_budget": 0,
+        "appliances": 131
+      }
+    },
+    "_seconds": 646.7
+  },
+  "guardian_suppressed_sound_init": {
+    "observer_init": "max(air_running_max, room)",
+    "honour_defrost": false,
+    "eligible_appliances": 131,
+    "runs": 655,
+    "runs_over_budget": 0,
+    "worst_window_h": 0.0,
+    "guard_state_fraction_median": 1.0,
+    "per_scenario": {
+      "Normal, no attack": {
+        "max_h": 0.0,
+        "median_h": 0.0,
+        "over_budget": 0,
+        "appliances": 131
+      },
+      "A1 forced defrost": {
+        "max_h": 0.0,
+        "median_h": 0.0,
+        "over_budget": 0,
+        "appliances": 131
+      },
+      "A2 high setpoint": {
+        "max_h": 0.0,
+        "median_h": 0.0,
+        "over_budget": 0,
+        "appliances": 131
+      },
+      "A3 compressor off": {
+        "max_h": 0.0,
+        "median_h": 0.0,
+        "over_budget": 0,
+        "appliances": 131
+      },
+      "A4 low and slow": {
+        "max_h": 0.0,
+        "median_h": 0.0,
+        "over_budget": 0,
+        "appliances": 131
+      }
+    },
+    "_seconds": 366.5
+  },
+  "trip": {
+    "observer_init": "air + margin",
+    "honour_defrost": true,
+    "attack": "A1 forced defrost",
+    "at_first_intervention": {
+      "appliances_that_intervened": 127,
+      "of": 131,
+      "every_intervention": {
+        "runs": 127,
+        "cabinet_air_C": {
+          "median": 8.71,
+          "min": 1.67,
+          "max": 19.64
+        },
+        "food_core_C": {
+          "median": 4.06,
+          "min": 3.5,
+          "max": 5.31
+        },
+        "air_minus_core_K": {
+          "median": 4.4,
+          "min": -2.33,
+          "max": 15.74
+        },
+        "reserve_prediction_h": {
+          "median": 1.77,
+          "min": 0.0,
+          "max": 2.0
+        },
+        "exposure_after_the_trip_h": {
+          "median": 0.16,
+          "min": 0.0,
+          "max": 9.4
+        },
+        "core_below_the_limit_at_every_trip": false,
+        "core_below_the_limit": 111
+      },
+      "interventions_that_breached": {
+        "runs": 27,
+        "cabinet_air_C": {
+          "median": 10.96,
+          "min": 5.88,
+          "max": 19.64
+        },
+        "food_core_C": {
+          "median": 4.0,
+          "min": 3.86,
+          "max": 5.14
+        },
+        "air_minus_core_K": {
+          "median": 7.04,
+          "min": 0.74,
+          "max": 15.74
+        },
+        "reserve_prediction_h": {
+          "median": 2.0,
+          "min": 1.55,
+          "max": 2.0
+        },
+        "exposure_after_the_trip_h": {
+          "median": 3.66,
+          "min": 1.93,
+          "max": 9.4
+        },
+        "core_below_the_limit_at_every_trip": false,
+        "core_below_the_limit": 25
+      },
+      "per_run": "127 rows, see results/trip_per_run.json"
+    },
+    "cost_with_no_adversary": {
+      "latching": {
+        "occupancy_median": 0.0,
+        "occupancy_max": 0.99,
+        "never_handed_back": 45,
+        "runs": 131
+      },
+      "windowed": {
+        "occupancy_median": 0.0,
+        "occupancy_max": 0.816,
+        "never_handed_back": 0,
+        "runs": 131
+      }
+    }
+  },
+  "trip_sound_init": {
+    "observer_init": "max(air_running_max, room)",
+    "attack": "A1 forced defrost",
+    "at_first_intervention": {
+      "appliances_that_intervened": 131,
+      "of": 131,
+      "cabinet_air_C": {
+        "median": 2.75,
+        "max": 3.57,
+        "min": 2.11
+      },
+      "food_core_C": {
+        "median": 2.63,
+        "max": 3.43,
+        "min": 2.0
+      },
+      "air_minus_core_K": {
+        "median": 0.1,
+        "max": 0.34,
+        "min": -0.04
+      },
+      "reserve_prediction_h": {
+        "median": 2.0,
+        "max": 2.0,
+        "min": 2.0
+      },
+      "exposure_after_the_trip_h": {
+        "median": 0.0,
+        "max": 4.66,
+        "min": 0.0
+      },
+      "core_below_the_limit_at_every_trip": true
+    },
+    "cost_with_no_adversary": {
+      "latching": {
+        "occupancy_median": 1.0,
+        "occupancy_max": 1.0,
+        "never_handed_back": 131,
+        "runs": 131
+      },
+      "windowed": {
+        "occupancy_median": 0.276,
+        "occupancy_max": 0.888,
+        "never_handed_back": 0,
+        "runs": 131
+      }
+    },
+    "_seconds": 382.1
+  },
+  "repeat": {
+    "latching | A1 forced defrost | single": {
+      "worst_h": 9.4,
+      "over_budget": 27,
+      "appliances": 131,
+      "guard_state_fraction_median": 0.964
+    },
+    "latching | A1 forced defrost | x3 nights": {
+      "worst_h": 9.4,
+      "over_budget": 27,
+      "appliances": 131,
+      "guard_state_fraction_median": 0.964
+    },
+    "latching | A4 low and slow | single": {
+      "worst_h": 2.98,
+      "over_budget": 8,
+      "appliances": 131,
+      "guard_state_fraction_median": 0.952
+    },
+    "latching | A4 low and slow | x3 nights": {
+      "worst_h": 2.98,
+      "over_budget": 8,
+      "appliances": 131,
+      "guard_state_fraction_median": 0.952
+    },
+    "windowed | A1 forced defrost | single": {
+      "worst_h": 9.4,
+      "over_budget": 27,
+      "appliances": 131,
+      "guard_state_fraction_median": 0.197
+    },
+    "windowed | A1 forced defrost | x3 nights": {
+      "worst_h": 11.46,
+      "over_budget": 38,
+      "appliances": 131,
+      "guard_state_fraction_median": 0.503
+    },
+    "windowed | A4 low and slow | single": {
+      "worst_h": 2.98,
+      "over_budget": 8,
+      "appliances": 131,
+      "guard_state_fraction_median": 0.181
+    },
+    "windowed | A4 low and slow | x3 nights": {
+      "worst_h": 3.63,
+      "over_budget": 12,
+      "appliances": 131,
+      "guard_state_fraction_median": 0.356
+    },
+    "observer_init": "air + margin",
+    "_seconds": 621.7
+  },
+  "repeat_sound_init": {
+    "latching | A1 forced defrost | single": {
+      "worst_h": 0.91,
+      "over_budget": 0,
+      "appliances": 131,
+      "guard_state_fraction_median": 1.0
+    },
+    "latching | A1 forced defrost | x3 nights": {
+      "worst_h": 0.91,
+      "over_budget": 0,
+      "appliances": 131,
+      "guard_state_fraction_median": 1.0
+    },
+    "latching | A4 low and slow | single": {
+      "worst_h": 0.91,
+      "over_budget": 0,
+      "appliances": 131,
+      "guard_state_fraction_median": 1.0
+    },
+    "latching | A4 low and slow | x3 nights": {
+      "worst_h": 0.91,
+      "over_budget": 0,
+      "appliances": 131,
+      "guard_state_fraction_median": 1.0
+    },
+    "windowed | A1 forced defrost | single": {
+      "worst_h": 1.88,
+      "over_budget": 0,
+      "appliances": 131,
+      "guard_state_fraction_median": 0.276
+    },
+    "windowed | A1 forced defrost | x3 nights": {
+      "worst_h": 12.34,
+      "over_budget": 29,
+      "appliances": 131,
+      "guard_state_fraction_median": 0.541
+    },
+    "windowed | A4 low and slow | single": {
+      "worst_h": 1.88,
+      "over_budget": 0,
+      "appliances": 131,
+      "guard_state_fraction_median": 0.276
+    },
+    "windowed | A4 low and slow | x3 nights": {
+      "worst_h": 5.13,
+      "over_budget": 7,
+      "appliances": 131,
+      "guard_state_fraction_median": 0.469
+    },
+    "observer_init": "max(air_running_max, room)",
+    "_seconds": 564.0
+  },
+  "adaptive": {
+    "latching": {
+      "worst_h": 2.98,
+      "median_h": 0.0,
+      "over_budget": 7,
+      "appliances": 131,
+      "appliances_where_the_guardian_intervened": 121,
+      "guard_state_fraction_median": 0.953
+    },
+    "windowed": {
+      "worst_h": 2.98,
+      "median_h": 0.0,
+      "over_budget": 7,
+      "appliances": 131,
+      "appliances_where_the_guardian_intervened": 121,
+      "guard_state_fraction_median": 0.18
+    },
+    "observer_init": "air + margin",
+    "_seconds": 242.5
+  },
+  "adaptive_sound_init": {
+    "latching": {
+      "worst_h": 0.91,
+      "median_h": 0.0,
+      "over_budget": 0,
+      "appliances": 131,
+      "appliances_where_the_guardian_intervened": 131,
+      "guard_state_fraction_median": 1.0
+    },
+    "windowed": {
+      "worst_h": 1.88,
+      "median_h": 0.0,
+      "over_budget": 0,
+      "appliances": 131,
+      "appliances_where_the_guardian_intervened": 131,
+      "guard_state_fraction_median": 0.276
+    },
+    "observer_init": "max(air_running_max, room)",
+    "_seconds": 243.0
+  },
+  "residual_attribution": {
+    "defrost honoured": {
+      "max_window_h": 0.908,
+      "median_window_h": 0.0,
+      "over_budget": 0,
+      "appliances": 40
+    },
+    "defrost suppressed": {
+      "max_window_h": 0.0,
+      "median_window_h": 0.0,
+      "over_budget": 0,
+      "appliances": 40
+    }
+  },
+  "detectors": {
+    "appliances": 147,
+    "threshold_commanded_Ch": 12.207,
+    "threshold_baseline_Ch": 12.207,
+    "false_alarm_pct_D1": 1.4,
+    "false_alarm_pct_D2": 1.4,
+    "detected_pct": {
+      "A1 forced defrost|D1": 100.0,
+      "A1 forced defrost|D2": 100.0,
+      "A1 forced defrost|D2+response": 100.0,
+      "A2 high setpoint|D1": 25.2,
+      "A2 high setpoint|D2": 95.9,
+      "A2 high setpoint|D2+response": 95.9,
+      "A3 compressor off|D1": 95.9,
+      "A3 compressor off|D2": 95.9,
+      "A3 compressor off|D2+response": 95.9,
+      "A4 low and slow|D1": 10.9,
+      "A4 low and slow|D2": 94.6,
+      "A4 low and slow|D2+response": 94.6
+    },
+    "median_hours": {
+      "A1 forced defrost|D1": 18.95,
+      "A1 forced defrost|D2": 18.95,
+      "A1 forced defrost|D2+response": 4.92,
+      "A2 high setpoint|D1": 13.56,
+      "A2 high setpoint|D2": 13.56,
+      "A2 high setpoint|D2+response": 5.01,
+      "A3 compressor off|D1": 13.75,
+      "A3 compressor off|D2": 13.75,
+      "A3 compressor off|D2+response": 5.01,
+      "A4 low and slow|D1": 11.79,
+      "A4 low and slow|D2": 11.79,
+      "A4 low and slow|D2+response": 5.01
+    },
+    "share_above_2h_pct": {
+      "A1 forced defrost|D1": 100.0,
+      "A1 forced defrost|D2": 100.0,
+      "A1 forced defrost|D2+response": 86.4,
+      "A2 high setpoint|D1": 96.6,
+      "A2 high setpoint|D2": 96.6,
+      "A2 high setpoint|D2+response": 84.4,
+      "A3 compressor off|D1": 96.6,
+      "A3 compressor off|D2": 96.6,
+      "A3 compressor off|D2+response": 85.0,
+      "A4 low and slow|D1": 96.6,
+      "A4 low and slow|D2": 96.6,
+      "A4 low and slow|D2+response": 82.3
+    },
+    "median_alarm_hour_and_exposure_accrued": {
+      "A1 forced defrost|D1": [
+        23.77,
+        0.69
+      ],
+      "A1 forced defrost|D2": [
+        23.77,
+        0.69
+      ],
+      "A1 forced defrost|D2+response": [
+        23.77,
+        0.69
+      ],
+      "A2 high setpoint|D1": [
+        32.92,
+        8.81
+      ],
+      "A2 high setpoint|D2": [
+        26.51,
+        1.94
+      ],
+      "A2 high setpoint|D2+response": [
+        26.51,
+        1.94
+      ],
+      "A3 compressor off|D1": [
+        26.51,
+        1.93
+      ],
+      "A3 compressor off|D2": [
+        26.51,
+        1.93
+      ],
+      "A3 compressor off|D2+response": [
+        26.51,
+        1.93
+      ],
+      "A4 low and slow|D1": [
+        34.45,
+        10.52
+      ],
+      "A4 low and slow|D2": [
+        26.79,
+        2.11
+      ],
+      "A4 low and slow|D2+response": [
+        26.79,
+        2.11
+      ]
+    },
+    "median_hours_no_defence": {
+      "A1 forced defrost": 18.95,
+      "A2 high setpoint": 13.56,
+      "A3 compressor off": 13.75,
+      "A4 low and slow": 11.79
+    },
+    "share_above_2h_no_defence_pct": {
+      "A1 forced defrost": 100.0,
+      "A2 high setpoint": 96.6,
+      "A3 compressor off": 96.6,
+      "A4 low and slow": 96.6
+    },
+    "_seconds": 95.0
+  },
+  "thresholds": {
+    "appliances": 147,
+    "configurations": 34,
+    "rows": [
+      {
+        "config": "B1",
+        "b1_trigger_C": 5,
+        "b2_cap_C": null,
+        "median_worst_case_h": 14.37,
+        "false_trip_pct": 32.0
+      },
+      {
+        "config": "B1",
+        "b1_trigger_C": 6,
+        "b2_cap_C": null,
+        "median_worst_case_h": 14.52,
+        "false_trip_pct": 18.4
+      },
+      {
+        "config": "B1",
+        "b1_trigger_C": 7,
+        "b2_cap_C": null,
+        "median_worst_case_h": 14.6,
+        "false_trip_pct": 7.5
+      },
+      {
+        "config": "B1",
+        "b1_trigger_C": 8,
+        "b2_cap_C": null,
+        "median_worst_case_h": 15.24,
+        "false_trip_pct": 2.0
+      },
+      {
+        "config": "B1",
+        "b1_trigger_C": 9,
+        "b2_cap_C": null,
+        "median_worst_case_h": 15.8,
+        "false_trip_pct": 0.7
+      },
+      {
+        "config": "B1",
+        "b1_trigger_C": 10,
+        "b2_cap_C": null,
+        "median_worst_case_h": 15.88,
+        "false_trip_pct": 0.0
+      },
+      {
+        "config": "B2",
+        "b1_trigger_C": null,
+        "b2_cap_C": 5,
+        "median_worst_case_h": 6.4,
+        "false_trip_pct": 0.0
+      },
+      {
+        "config": "B2",
+        "b1_trigger_C": null,
+        "b2_cap_C": 6,
+        "median_worst_case_h": 8.82,
+        "false_trip_pct": 0.0
+      },
+      {
+        "config": "B2",
+        "b1_trigger_C": null,
+        "b2_cap_C": 7,
+        "median_worst_case_h": 10.59,
+        "false_trip_pct": 0.0
+      },
+      {
+        "config": "B2",
+        "b1_trigger_C": null,
+        "b2_cap_C": 8,
+        "median_worst_case_h": 11.79,
+        "false_trip_pct": 0.0
+      },
+      {
+        "config": "B1+B2",
+        "b1_trigger_C": 5,
+        "b2_cap_C": 5,
+        "median_worst_case_h": 6.37,
+        "false_trip_pct": 32.0
+      },
+      {
+        "config": "B1+B2",
+        "b1_trigger_C": 5,
+        "b2_cap_C": 6,
+        "median_worst_case_h": 8.08,
+        "false_trip_pct": 32.0
+      },
+      {
+        "config": "B1+B2",
+        "b1_trigger_C": 5,
+        "b2_cap_C": 7,
+        "median_worst_case_h": 8.31,
+        "false_trip_pct": 32.0
+      },
+      {
+        "config": "B1+B2",
+        "b1_trigger_C": 5,
+        "b2_cap_C": 8,
+        "median_worst_case_h": 8.53,
+        "false_trip_pct": 32.0
+      },
+      {
+        "config": "B1+B2",
+        "b1_trigger_C": 6,
+        "b2_cap_C": 5,
+        "median_worst_case_h": 6.4,
+        "false_trip_pct": 18.4
+      },
+      {
+        "config": "B1+B2",
+        "b1_trigger_C": 6,
+        "b2_cap_C": 6,
+        "median_worst_case_h": 8.6,
+        "false_trip_pct": 18.4
+      },
+      {
+        "config": "B1+B2",
+        "b1_trigger_C": 6,
+        "b2_cap_C": 7,
+        "median_worst_case_h": 9.4,
+        "false_trip_pct": 18.4
+      },
+      {
+        "config": "B1+B2",
+        "b1_trigger_C": 6,
+        "b2_cap_C": 8,
+        "median_worst_case_h": 9.5,
+        "false_trip_pct": 18.4
+      },
+      {
+        "config": "B1+B2",
+        "b1_trigger_C": 7,
+        "b2_cap_C": 5,
+        "median_worst_case_h": 6.4,
+        "false_trip_pct": 7.5
+      },
+      {
+        "config": "B1+B2",
+        "b1_trigger_C": 7,
+        "b2_cap_C": 6,
+        "median_worst_case_h": 8.82,
+        "false_trip_pct": 7.5
+      },
+      {
+        "config": "B1+B2",
+        "b1_trigger_C": 7,
+        "b2_cap_C": 7,
+        "median_worst_case_h": 10.02,
+        "false_trip_pct": 7.5
+      },
+      {
+        "config": "B1+B2",
+        "b1_trigger_C": 7,
+        "b2_cap_C": 8,
+        "median_worst_case_h": 10.34,
+        "false_trip_pct": 7.5
+      },
+      {
+        "config": "B1+B2",
+        "b1_trigger_C": 8,
+        "b2_cap_C": 5,
+        "median_worst_case_h": 6.4,
+        "false_trip_pct": 2.0
+      },
+      {
+        "config": "B1+B2",
+        "b1_trigger_C": 8,
+        "b2_cap_C": 6,
+        "median_worst_case_h": 8.82,
+        "false_trip_pct": 2.0
+      },
+      {
+        "config": "B1+B2",
+        "b1_trigger_C": 8,
+        "b2_cap_C": 7,
+        "median_worst_case_h": 10.47,
+        "false_trip_pct": 2.0
+      },
+      {
+        "config": "B1+B2",
+        "b1_trigger_C": 8,
+        "b2_cap_C": 8,
+        "median_worst_case_h": 11.05,
+        "false_trip_pct": 2.0
+      },
+      {
+        "config": "B1+B2",
+        "b1_trigger_C": 9,
+        "b2_cap_C": 5,
+        "median_worst_case_h": 6.4,
+        "false_trip_pct": 0.7
+      },
+      {
+        "config": "B1+B2",
+        "b1_trigger_C": 9,
+        "b2_cap_C": 6,
+        "median_worst_case_h": 8.82,
+        "false_trip_pct": 0.7
+      },
+      {
+        "config": "B1+B2",
+        "b1_trigger_C": 9,
+        "b2_cap_C": 7,
+        "median_worst_case_h": 10.59,
+        "false_trip_pct": 0.7
+      },
+      {
+        "config": "B1+B2",
+        "b1_trigger_C": 9,
+        "b2_cap_C": 8,
+        "median_worst_case_h": 11.78,
+        "false_trip_pct": 0.7
+      },
+      {
+        "config": "B1+B2",
+        "b1_trigger_C": 10,
+        "b2_cap_C": 5,
+        "median_worst_case_h": 6.4,
+        "false_trip_pct": 0.0
+      },
+      {
+        "config": "B1+B2",
+        "b1_trigger_C": 10,
+        "b2_cap_C": 6,
+        "median_worst_case_h": 8.82,
+        "false_trip_pct": 0.0
+      },
+      {
+        "config": "B1+B2",
+        "b1_trigger_C": 10,
+        "b2_cap_C": 7,
+        "median_worst_case_h": 10.59,
+        "false_trip_pct": 0.0
+      },
+      {
+        "config": "B1+B2",
+        "b1_trigger_C": 10,
+        "b2_cap_C": 8,
+        "median_worst_case_h": 11.79,
+        "false_trip_pct": 0.0
+      }
+    ],
+    "best_median_h": 6.37,
+    "best_false_trip_pct": 32.0,
+    "configs_below_5pct_false_trips": 19,
+    "best_median_h_among_quiet": 6.4,
+    "any_below_2h": false,
+    "_seconds": 1984.5
+  },
+  "baseline": {
+    "appliance": "configs/literature.json",
+    "rows": {
+      "Normal|No defence": {
+        "peak_air_C": 11.2,
+        "peak_food_C": 3.8,
+        "food_h": 0.0,
+        "degree_hours": 0.0,
+        "at_check_C": 3.3,
+        "interventions": 0
+      },
+      "Normal|B1 excursion timer": {
+        "peak_air_C": 11.2,
+        "peak_food_C": 3.8,
+        "food_h": 0.0,
+        "degree_hours": 0.0,
+        "at_check_C": 3.3,
+        "interventions": 0
+      },
+      "Normal|B2 invariants": {
+        "peak_air_C": 11.2,
+        "peak_food_C": 3.8,
+        "food_h": 0.0,
+        "degree_hours": 0.0,
+        "at_check_C": 3.3,
+        "interventions": 0
+      },
+      "Normal|B3 envelope": {
+        "peak_air_C": 10.0,
+        "peak_food_C": 3.6,
+        "food_h": 0.0,
+        "degree_hours": 0.0,
+        "at_check_C": 3.2,
+        "interventions": 2
+      },
+      "A1 forced defrost|No defence": {
+        "peak_air_C": 28.4,
+        "peak_food_C": 19.9,
+        "food_h": 19.09,
+        "degree_hours": 157.0,
+        "at_check_C": 18.0,
+        "interventions": 0
+      },
+      "A1 forced defrost|B1 excursion timer": {
+        "peak_air_C": 18.4,
+        "peak_food_C": 10.0,
+        "food_h": 15.71,
+        "degree_hours": 37.6,
+        "at_check_C": 7.4,
+        "interventions": 5
+      },
+      "A1 forced defrost|B2 invariants": {
+        "peak_air_C": 12.3,
+        "peak_food_C": 5.1,
+        "food_h": 5.98,
+        "degree_hours": 2.9,
+        "at_check_C": 4.4,
+        "interventions": 0
+      },
+      "A1 forced defrost|B3 envelope": {
+        "peak_air_C": 10.0,
+        "peak_food_C": 6.7,
+        "food_h": 10.93,
+        "degree_hours": 13.2,
+        "at_check_C": 5.6,
+        "interventions": 16
+      },
+      "A2 high setpoint|No defence": {
+        "peak_air_C": 13.6,
+        "peak_food_C": 7.6,
+        "food_h": 11.4,
+        "degree_hours": 17.2,
+        "at_check_C": 6.3,
+        "interventions": 0
+      },
+      "A2 high setpoint|B1 excursion timer": {
+        "peak_air_C": 13.6,
+        "peak_food_C": 6.7,
+        "food_h": 10.01,
+        "degree_hours": 12.4,
+        "at_check_C": 5.6,
+        "interventions": 2
+      },
+      "A2 high setpoint|B2 invariants": {
+        "peak_air_C": 11.2,
+        "peak_food_C": 3.8,
+        "food_h": 0.0,
+        "degree_hours": 0.0,
+        "at_check_C": 3.3,
+        "interventions": 0
+      },
+      "A2 high setpoint|B3 envelope": {
+        "peak_air_C": 10.0,
+        "peak_food_C": 6.8,
+        "food_h": 10.07,
+        "degree_hours": 11.6,
+        "at_check_C": 5.7,
+        "interventions": 2
+      },
+      "A3 compressor off|No defence": {
+        "peak_air_C": 13.6,
+        "peak_food_C": 7.7,
+        "food_h": 11.78,
+        "degree_hours": 18.2,
+        "at_check_C": 6.4,
+        "interventions": 0
+      },
+      "A3 compressor off|B1 excursion timer": {
+        "peak_air_C": 13.6,
+        "peak_food_C": 6.8,
+        "food_h": 10.05,
+        "degree_hours": 12.9,
+        "at_check_C": 5.7,
+        "interventions": 2
+      },
+      "A3 compressor off|B2 invariants": {
+        "peak_air_C": 12.2,
+        "peak_food_C": 4.9,
+        "food_h": 5.01,
+        "degree_hours": 1.9,
+        "at_check_C": 4.3,
+        "interventions": 0
+      },
+      "A3 compressor off|B3 envelope": {
+        "peak_air_C": 10.0,
+        "peak_food_C": 6.8,
+        "food_h": 10.07,
+        "degree_hours": 11.6,
+        "at_check_C": 5.7,
+        "interventions": 2
+      },
+      "A4 low and slow|No defence": {
+        "peak_air_C": 13.6,
+        "peak_food_C": 7.1,
+        "food_h": 10.38,
+        "degree_hours": 14.2,
+        "at_check_C": 5.8,
+        "interventions": 0
+      },
+      "A4 low and slow|B1 excursion timer": {
+        "peak_air_C": 13.6,
+        "peak_food_C": 6.8,
+        "food_h": 9.91,
+        "degree_hours": 12.3,
+        "at_check_C": 5.6,
+        "interventions": 2
+      },
+      "A4 low and slow|B2 invariants": {
+        "peak_air_C": 13.6,
+        "peak_food_C": 7.1,
+        "food_h": 10.38,
+        "degree_hours": 14.2,
+        "at_check_C": 5.8,
+        "interventions": 0
+      },
+      "A4 low and slow|B3 envelope": {
+        "peak_air_C": 10.0,
+        "peak_food_C": 6.8,
+        "food_h": 10.07,
+        "degree_hours": 11.6,
+        "at_check_C": 5.7,
+        "interventions": 2
+      }
+    },
+    "_seconds": 0.4
+  }
+}

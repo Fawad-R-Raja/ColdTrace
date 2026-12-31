@@ -1,0 +1,20 @@
+{
+  "_comment": "Sweep ranges (min, max), sampled uniformly by Latin hypercube. Basis for each range: PARAMETERS.md.",
+  "ranges": {
+    "UA": [0.8, 1.8],
+    "T_room": [15.0, 32.0],
+    "food_kg": [5.0, 40.0],
+    "Q_comp": [35.0, 80.0],
+    "Q_heat": [30.0, 120.0],
+    "setpoint": [2.0, 5.0],
+    "defrost_interval_h": [6.0, 15.0],
+    "defrost_min": [15.0, 45.0],
+    "defrost_phase": [0.0, 1.0],
+    "doors_per_day": [0.0, 40.0],
+    "C_air_kJ": [5.0, 30.0],
+    "h_af": [2.0, 15.0]
+  },
+  "fixed": {
+    "door_open_min": 0.5
+  }
+}

@@ -1,0 +1,743 @@
+[
+  {
+    "name": "FR1",
+    "country": "France",
+    "hours": 269.0,
+    "interval_min": 60.0,
+    "mean_air_C": 7.22,
+    "air_window_h": 24.0,
+    "food_window_h": {
+      "nominal": 24.0,
+      "fastest swept": 24.0,
+      "slowest swept": 24.0
+    }
+  },
+  {
+    "name": "FR10",
+    "country": "France",
+    "hours": 670.0,
+    "interval_min": 60.0,
+    "mean_air_C": 5.64,
+    "air_window_h": 24.0,
+    "food_window_h": {
+      "nominal": 24.0,
+      "fastest swept": 24.0,
+      "slowest swept": 24.0
+    }
+  },
+  {
+    "name": "FR11",
+    "country": "France",
+    "hours": 230.0,
+    "interval_min": 60.0,
+    "mean_air_C": 8.31,
+    "air_window_h": 24.0,
+    "food_window_h": {
+      "nominal": 24.0,
+      "fastest swept": 24.0,
+      "slowest swept": 24.0
+    }
+  },
+  {
+    "name": "FR12",
+    "country": "France",
+    "hours": 503.0,
+    "interval_min": 60.0,
+    "mean_air_C": 6.99,
+    "air_window_h": 24.0,
+    "food_window_h": {
+      "nominal": 24.0,
+      "fastest swept": 24.0,
+      "slowest swept": 24.0
+    }
+  },
+  {
+    "name": "FR13",
+    "country": "France",
+    "hours": 343.0,
+    "interval_min": 60.0,
+    "mean_air_C": 3.99,
+    "air_window_h": 16.69,
+    "food_window_h": {
+      "nominal": 18.51,
+      "fastest swept": 16.93,
+      "slowest swept": 24.0
+    }
+  },
+  {
+    "name": "FR15",
+    "country": "France",
+    "hours": 585.0,
+    "interval_min": 60.0,
+    "mean_air_C": 6.03,
+    "air_window_h": 24.0,
+    "food_window_h": {
+      "nominal": 24.0,
+      "fastest swept": 24.0,
+      "slowest swept": 24.0
+    }
+  },
+  {
+    "name": "FR2",
+    "country": "France",
+    "hours": 333.0,
+    "interval_min": 60.0,
+    "mean_air_C": 5.08,
+    "air_window_h": 24.0,
+    "food_window_h": {
+      "nominal": 24.0,
+      "fastest swept": 24.0,
+      "slowest swept": 24.0
+    }
+  },
+  {
+    "name": "FR3",
+    "country": "France",
+    "hours": 311.0,
+    "interval_min": 60.0,
+    "mean_air_C": 7.18,
+    "air_window_h": 24.0,
+    "food_window_h": {
+      "nominal": 24.0,
+      "fastest swept": 24.0,
+      "slowest swept": 24.0
+    }
+  },
+  {
+    "name": "FR4",
+    "country": "France",
+    "hours": 670.0,
+    "interval_min": 60.0,
+    "mean_air_C": 8.17,
+    "air_window_h": 24.0,
+    "food_window_h": {
+      "nominal": 24.0,
+      "fastest swept": 24.0,
+      "slowest swept": 24.0
+    }
+  },
+  {
+    "name": "FR5",
+    "country": "France",
+    "hours": 364.0,
+    "interval_min": 60.0,
+    "mean_air_C": 5.33,
+    "air_window_h": 24.0,
+    "food_window_h": {
+      "nominal": 24.0,
+      "fastest swept": 24.0,
+      "slowest swept": 24.0
+    }
+  },
+  {
+    "name": "FR6",
+    "country": "France",
+    "hours": 357.0,
+    "interval_min": 60.0,
+    "mean_air_C": 7.47,
+    "air_window_h": 24.0,
+    "food_window_h": {
+      "nominal": 24.0,
+      "fastest swept": 24.0,
+      "slowest swept": 24.0
+    }
+  },
+  {
+    "name": "FR7",
+    "country": "France",
+    "hours": 358.0,
+    "interval_min": 60.0,
+    "mean_air_C": 7.49,
+    "air_window_h": 24.0,
+    "food_window_h": {
+      "nominal": 24.0,
+      "fastest swept": 24.0,
+      "slowest swept": 24.0
+    }
+  },
+  {
+    "name": "FR8",
+    "country": "France",
+    "hours": 340.0,
+    "interval_min": 60.0,
+    "mean_air_C": 3.95,
+    "air_window_h": 24.0,
+    "food_window_h": {
+      "nominal": 24.0,
+      "fastest swept": 24.0,
+      "slowest swept": 24.0
+    }
+  },
+  {
+    "name": "FR9",
+    "country": "France",
+    "hours": 2230.0,
+    "interval_min": 60.0,
+    "mean_air_C": 4.83,
+    "air_window_h": 24.0,
+    "food_window_h": {
+      "nominal": 24.0,
+      "fastest swept": 24.0,
+      "slowest swept": 24.0
+    }
+  },
+  {
+    "name": "N1",
+    "country": "Norway",
+    "hours": 336.0,
+    "interval_min": 2.0,
+    "mean_air_C": 5.94,
+    "air_window_h": 24.0,
+    "food_window_h": {
+      "nominal": 24.0,
+      "fastest swept": 24.0,
+      "slowest swept": 24.0
+    }
+  },
+  {
+    "name": "N10",
+    "country": "Norway",
+    "hours": 336.0,
+    "interval_min": 2.0,
+    "mean_air_C": 4.99,
+    "air_window_h": 24.0,
+    "food_window_h": {
+      "nominal": 24.0,
+      "fastest swept": 24.0,
+      "slowest swept": 24.0
+    }
+  },
+  {
+    "name": "N11",
+    "country": "Norway",
+    "hours": 336.0,
+    "interval_min": 2.0,
+    "mean_air_C": 7.39,
+    "air_window_h": 24.0,
+    "food_window_h": {
+      "nominal": 24.0,
+      "fastest swept": 24.0,
+      "slowest swept": 24.0
+    }
+  },
+  {
+    "name": "N12",
+    "country": "Norway",
+    "hours": 336.0,
+    "interval_min": 2.0,
+    "mean_air_C": 3.12,
+    "air_window_h": 9.43,
+    "food_window_h": {
+      "nominal": 5.97,
+      "fastest swept": 9.21,
+      "slowest swept": 0.0
+    }
+  },
+  {
+    "name": "N13",
+    "country": "Norway",
+    "hours": 336.0,
+    "interval_min": 2.0,
+    "mean_air_C": 1.18,
+    "air_window_h": 8.22,
+    "food_window_h": {
+      "nominal": 7.45,
+      "fastest swept": 8.09,
+      "slowest swept": 0.0
+    }
+  },
+  {
+    "name": "N14",
+    "country": "Norway",
+    "hours": 336.0,
+    "interval_min": 2.0,
+    "mean_air_C": 8.02,
+    "air_window_h": 24.0,
+    "food_window_h": {
+      "nominal": 24.0,
+      "fastest swept": 24.0,
+      "slowest swept": 24.0
+    }
+  },
+  {
+    "name": "N2",
+    "country": "Norway",
+    "hours": 336.0,
+    "interval_min": 2.0,
+    "mean_air_C": 4.73,
+    "air_window_h": 24.0,
+    "food_window_h": {
+      "nominal": 24.0,
+      "fastest swept": 24.0,
+      "slowest swept": 24.0
+    }
+  },
+  {
+    "name": "N3",
+    "country": "Norway",
+    "hours": 336.0,
+    "interval_min": 2.0,
+    "mean_air_C": 6.85,
+    "air_window_h": 24.0,
+    "food_window_h": {
+      "nominal": 24.0,
+      "fastest swept": 24.0,
+      "slowest swept": 24.0
+    }
+  },
+  {
+    "name": "N4",
+    "country": "Norway",
+    "hours": 336.0,
+    "interval_min": 2.0,
+    "mean_air_C": 5.47,
+    "air_window_h": 24.0,
+    "food_window_h": {
+      "nominal": 24.0,
+      "fastest swept": 24.0,
+      "slowest swept": 24.0
+    }
+  },
+  {
+    "name": "N5",
+    "country": "Norway",
+    "hours": 336.0,
+    "interval_min": 2.0,
+    "mean_air_C": 4.9,
+    "air_window_h": 24.0,
+    "food_window_h": {
+      "nominal": 24.0,
+      "fastest swept": 24.0,
+      "slowest swept": 24.0
+    }
+  },
+  {
+    "name": "N6",
+    "country": "Norway",
+    "hours": 297.9,
+    "interval_min": 2.0,
+    "mean_air_C": 4.03,
+    "air_window_h": 24.0,
+    "food_window_h": {
+      "nominal": 24.0,
+      "fastest swept": 24.0,
+      "slowest swept": 24.0
+    }
+  },
+  {
+    "name": "N7",
+    "country": "Norway",
+    "hours": 336.0,
+    "interval_min": 2.0,
+    "mean_air_C": 3.56,
+    "air_window_h": 21.35,
+    "food_window_h": {
+      "nominal": 21.34,
+      "fastest swept": 20.53,
+      "slowest swept": 20.79
+    }
+  },
+  {
+    "name": "N8",
+    "country": "Norway",
+    "hours": 336.0,
+    "interval_min": 2.0,
+    "mean_air_C": 8.84,
+    "air_window_h": 24.0,
+    "food_window_h": {
+      "nominal": 24.0,
+      "fastest swept": 24.0,
+      "slowest swept": 24.0
+    }
+  },
+  {
+    "name": "N9",
+    "country": "Norway",
+    "hours": 336.0,
+    "interval_min": 2.0,
+    "mean_air_C": 7.01,
+    "air_window_h": 24.0,
+    "food_window_h": {
+      "nominal": 24.0,
+      "fastest swept": 24.0,
+      "slowest swept": 24.0
+    }
+  },
+  {
+    "name": "P01_Frigor\u00edfico",
+    "country": "Portugal",
+    "hours": 307.0,
+    "interval_min": 10.0,
+    "mean_air_C": 4.97,
+    "air_window_h": 24.0,
+    "food_window_h": {
+      "nominal": 24.0,
+      "fastest swept": 24.0,
+      "slowest swept": 24.0
+    }
+  },
+  {
+    "name": "P02_Frigor\u00edfico",
+    "country": "Portugal",
+    "hours": 313.3,
+    "interval_min": 10.0,
+    "mean_air_C": 4.5,
+    "air_window_h": 24.0,
+    "food_window_h": {
+      "nominal": 24.0,
+      "fastest swept": 24.0,
+      "slowest swept": 24.0
+    }
+  },
+  {
+    "name": "P03_Frigor\u00edfico",
+    "country": "Portugal",
+    "hours": 338.0,
+    "interval_min": 10.0,
+    "mean_air_C": 7.11,
+    "air_window_h": 24.0,
+    "food_window_h": {
+      "nominal": 24.0,
+      "fastest swept": 24.0,
+      "slowest swept": 24.0
+    }
+  },
+  {
+    "name": "P04_Frigor\u00edfico",
+    "country": "Portugal",
+    "hours": 338.0,
+    "interval_min": 10.0,
+    "mean_air_C": 5.38,
+    "air_window_h": 24.0,
+    "food_window_h": {
+      "nominal": 24.0,
+      "fastest swept": 24.0,
+      "slowest swept": 24.0
+    }
+  },
+  {
+    "name": "P06_Frigor\u00edfico",
+    "country": "Portugal",
+    "hours": 331.8,
+    "interval_min": 10.0,
+    "mean_air_C": 3.78,
+    "air_window_h": 9.43,
+    "food_window_h": {
+      "nominal": 8.05,
+      "fastest swept": 6.12,
+      "slowest swept": 24.0
+    }
+  },
+  {
+    "name": "P07_Frigor\u00edfico",
+    "country": "Portugal",
+    "hours": 337.2,
+    "interval_min": 10.0,
+    "mean_air_C": 8.79,
+    "air_window_h": 24.0,
+    "food_window_h": {
+      "nominal": 24.0,
+      "fastest swept": 24.0,
+      "slowest swept": 24.0
+    }
+  },
+  {
+    "name": "P08_Frigor\u00edfico",
+    "country": "Portugal",
+    "hours": 338.8,
+    "interval_min": 10.0,
+    "mean_air_C": 3.23,
+    "air_window_h": 8.52,
+    "food_window_h": {
+      "nominal": 1.15,
+      "fastest swept": 6.81,
+      "slowest swept": 0.0
+    }
+  },
+  {
+    "name": "P09_Frigor\u00edfico",
+    "country": "Portugal",
+    "hours": 338.7,
+    "interval_min": 10.0,
+    "mean_air_C": 4.47,
+    "air_window_h": 24.0,
+    "food_window_h": {
+      "nominal": 24.0,
+      "fastest swept": 24.0,
+      "slowest swept": 24.0
+    }
+  },
+  {
+    "name": "P10_Frigor\u00edfico",
+    "country": "Portugal",
+    "hours": 339.2,
+    "interval_min": 10.0,
+    "mean_air_C": 4.84,
+    "air_window_h": 22.46,
+    "food_window_h": {
+      "nominal": 24.0,
+      "fastest swept": 24.0,
+      "slowest swept": 24.0
+    }
+  },
+  {
+    "name": "P11_Frigor\u00edfico",
+    "country": "Portugal",
+    "hours": 336.3,
+    "interval_min": 10.0,
+    "mean_air_C": 7.99,
+    "air_window_h": 24.0,
+    "food_window_h": {
+      "nominal": 24.0,
+      "fastest swept": 24.0,
+      "slowest swept": 24.0
+    }
+  },
+  {
+    "name": "P12_Frigor\u00edfico",
+    "country": "Portugal",
+    "hours": 387.5,
+    "interval_min": 15.0,
+    "mean_air_C": 4.14,
+    "air_window_h": 19.65,
+    "food_window_h": {
+      "nominal": 24.0,
+      "fastest swept": 24.0,
+      "slowest swept": 24.0
+    }
+  },
+  {
+    "name": "P13_Frigor\u00edfico",
+    "country": "Portugal",
+    "hours": 339.0,
+    "interval_min": 10.0,
+    "mean_air_C": 4.94,
+    "air_window_h": 20.17,
+    "food_window_h": {
+      "nominal": 24.0,
+      "fastest swept": 23.03,
+      "slowest swept": 24.0
+    }
+  },
+  {
+    "name": "P14_Frigor\u00edfico",
+    "country": "Portugal",
+    "hours": 336.2,
+    "interval_min": 10.0,
+    "mean_air_C": 9.14,
+    "air_window_h": 24.0,
+    "food_window_h": {
+      "nominal": 24.0,
+      "fastest swept": 24.0,
+      "slowest swept": 24.0
+    }
+  },
+  {
+    "name": "P15_Frigor\u00edfico",
+    "country": "Portugal",
+    "hours": 337.3,
+    "interval_min": 10.0,
+    "mean_air_C": 5.58,
+    "air_window_h": 24.0,
+    "food_window_h": {
+      "nominal": 24.0,
+      "fastest swept": 24.0,
+      "slowest swept": 24.0
+    }
+  },
+  {
+    "name": "RO1 Temperature data",
+    "country": "Romania",
+    "hours": 400.1,
+    "interval_min": 3.58,
+    "mean_air_C": 4.76,
+    "air_window_h": 23.96,
+    "food_window_h": {
+      "nominal": 24.0,
+      "fastest swept": 24.0,
+      "slowest swept": 24.0
+    }
+  },
+  {
+    "name": "RO5 Temperature data",
+    "country": "Romania",
+    "hours": 318.3,
+    "interval_min": 3.58,
+    "mean_air_C": 3.13,
+    "air_window_h": 12.16,
+    "food_window_h": {
+      "nominal": 15.93,
+      "fastest swept": 14.14,
+      "slowest swept": 24.0
+    }
+  },
+  {
+    "name": "UK 13 Fridge temperature",
+    "country": "UK",
+    "hours": 335.6,
+    "interval_min": 2.0,
+    "mean_air_C": 5.47,
+    "air_window_h": 24.0,
+    "food_window_h": {
+      "nominal": 24.0,
+      "fastest swept": 24.0,
+      "slowest swept": 24.0
+    }
+  },
+  {
+    "name": "UK1 Fridge temperature",
+    "country": "UK",
+    "hours": 198.1,
+    "interval_min": 2.0,
+    "mean_air_C": 3.36,
+    "air_window_h": 7.35,
+    "food_window_h": {
+      "nominal": 8.89,
+      "fastest swept": 1.75,
+      "slowest swept": 24.0
+    }
+  },
+  {
+    "name": "UK10 Fridge temperature",
+    "country": "UK",
+    "hours": 539.8,
+    "interval_min": 2.0,
+    "mean_air_C": 7.99,
+    "air_window_h": 24.0,
+    "food_window_h": {
+      "nominal": 24.0,
+      "fastest swept": 24.0,
+      "slowest swept": 24.0
+    }
+  },
+  {
+    "name": "UK11 Fridge temperature",
+    "country": "UK",
+    "hours": 333.3,
+    "interval_min": 2.0,
+    "mean_air_C": -0.64,
+    "air_window_h": 2.27,
+    "food_window_h": {
+      "nominal": 8.88,
+      "fastest swept": 0.76,
+      "slowest swept": 24.0
+    }
+  },
+  {
+    "name": "UK12 Fridge temperature",
+    "country": "UK",
+    "hours": 542.4,
+    "interval_min": 2.0,
+    "mean_air_C": 1.14,
+    "air_window_h": 8.5,
+    "food_window_h": {
+      "nominal": 8.65,
+      "fastest swept": 7.31,
+      "slowest swept": 24.0
+    }
+  },
+  {
+    "name": "UK14 Fridge temperature",
+    "country": "UK",
+    "hours": 545.5,
+    "interval_min": 2.0,
+    "mean_air_C": 11.63,
+    "air_window_h": 24.0,
+    "food_window_h": {
+      "nominal": 24.0,
+      "fastest swept": 24.0,
+      "slowest swept": 24.0
+    }
+  },
+  {
+    "name": "UK15 Fridge temperature",
+    "country": "UK",
+    "hours": 335.4,
+    "interval_min": 2.0,
+    "mean_air_C": 8.26,
+    "air_window_h": 24.0,
+    "food_window_h": {
+      "nominal": 24.0,
+      "fastest swept": 24.0,
+      "slowest swept": 24.0
+    }
+  },
+  {
+    "name": "UK2 Fridge temperature",
+    "country": "UK",
+    "hours": 531.1,
+    "interval_min": 2.0,
+    "mean_air_C": 4.49,
+    "air_window_h": 20.26,
+    "food_window_h": {
+      "nominal": 24.0,
+      "fastest swept": 19.94,
+      "slowest swept": 24.0
+    }
+  },
+  {
+    "name": "UK3 Fridge temperature",
+    "country": "UK",
+    "hours": 506.3,
+    "interval_min": 2.0,
+    "mean_air_C": 4.66,
+    "air_window_h": 24.0,
+    "food_window_h": {
+      "nominal": 24.0,
+      "fastest swept": 24.0,
+      "slowest swept": 24.0
+    }
+  },
+  {
+    "name": "UK4 Fridge temperature",
+    "country": "UK",
+    "hours": 335.6,
+    "interval_min": 2.0,
+    "mean_air_C": 4.91,
+    "air_window_h": 24.0,
+    "food_window_h": {
+      "nominal": 24.0,
+      "fastest swept": 24.0,
+      "slowest swept": 24.0
+    }
+  },
+  {
+    "name": "UK7 Fridge temperature",
+    "country": "UK",
+    "hours": 289.9,
+    "interval_min": 2.0,
+    "mean_air_C": 5.71,
+    "air_window_h": 24.0,
+    "food_window_h": {
+      "nominal": 24.0,
+      "fastest swept": 24.0,
+      "slowest swept": 24.0
+    }
+  },
+  {
+    "name": "UK8 Fridge temperature",
+    "country": "UK",
+    "hours": 265.8,
+    "interval_min": 2.0,
+    "mean_air_C": 6.17,
+    "air_window_h": 23.81,
+    "food_window_h": {
+      "nominal": 24.0,
+      "fastest swept": 24.0,
+      "slowest swept": 24.0
+    }
+  },
+  {
+    "name": "UK9 Fridge temperature",
+    "country": "UK",
+    "hours": 360.4,
+    "interval_min": 2.0,
+    "mean_air_C": 2.89,
+    "air_window_h": 7.45,
+    "food_window_h": {
+      "nominal": 11.75,
+      "fastest swept": 5.25,
+      "slowest swept": 24.0
+    }
+  }
+]
